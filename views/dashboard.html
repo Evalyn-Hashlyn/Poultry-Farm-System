@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Sage Farm Dashboard</title>
+
+    <link rel="stylesheet" href="/css/dashboard.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <h2>SAGE FARM</h2>
+
+        <nav>
+            <a href="/birds">Birds</a>
+            <a href="/eggs">Eggs</a>
+            <a href="/feeds">Feeds</a>
+            <a href="/mortality">Mortality</a>
+            <a href="/sales">Sales</a>
+        </nav>
+
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+        <header>
+            <h1>Farm Analytics Dashboard</h1>
+        </header>
+
+        <!-- CARDS -->
+        <section class="cards">
+
+            <div class="card">
+                <h3>Total Birds</h3>
+                <p id="birdCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Eggs</h3>
+                <p id="eggCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Feed Stock</h3>
+                <p id="feedStock">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Revenue</h3>
+                <p id="revenue">UGX 0</p>
+            </div>
+
+        </section>
+
+        <!-- CHARTS -->
+        <section class="charts">
+
+            <div class="chart-card">
+                <h3>Egg Production</h3>
+                <canvas id="eggChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Sales Revenue</h3>
+                <canvas id="salesChart"></canvas>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/js/main.js"></script>
+<script src="/js/dashboard.js"></script>
+
+</body>
+</html>

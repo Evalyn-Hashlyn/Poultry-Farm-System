@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Sales Management</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+
+        <div class="logo">
+            <h2>SAGE FARM</h2>
+        </div>
+
+        <div class="nav-links">
+            <a href="/dashboard">Dashboard</a>
+            <a href="/birds">Birds</a>
+            <a href="/eggs">Eggs</a>
+            <a href="/feeds">Feeds</a>
+            <a href="/mortality">Mortality</a>
+            <a href="/sales">Sales</a>
+        </div>
+
+        <button onclick="logout()">
+            Logout
+        </button>
+
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <!-- PAGE HEADER -->
+        <div class="page-header">
+
+            <h1>Sales Management</h1>
+
+            <p>
+                Track poultry product sales,
+                revenue generation,
+                and financial performance.
+            </p>
+
+        </div>
+
+        <!-- FORM -->
+        <div class="form-container">
+
+            <h3>Add Sales Record</h3>
+
+            <div class="form-grid">
+
+                <input
+                    id="product"
+                    placeholder="Product (Eggs, Birds, etc.)"
+                >
+
+                <input
+                    id="quantity"
+                    type="number"
+                    placeholder="Quantity"
+                >
+
+                <input
+                    id="price"
+                    type="number"
+                    placeholder="Price Per Unit"
+                >
+
+                <input
+                    id="total"
+                    type="number"
+                    placeholder="Total"
+                    disabled
+                >
+
+                <input
+                    id="date"
+                    type="date"
+                >
+
+            </div>
+
+            <button
+                type="button"
+                onclick="addSale()"
+            >
+                Add Sale
+            </button>
+
+        </div>
+
+        <!-- TABLE -->
+        <div class="table-container">
+
+            <h3>Sales Records</h3>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Product</th>
+                        <th>Quantity</th>
+                        <th>Price</th>
+                        <th>Total</th>
+                        <th>Date</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="salesTable"></tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/sales.js"></script>
+
+</body>
+</html>

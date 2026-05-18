@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Egg Production</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+
+        <div class="logo">
+            <h2>SAGE FARM</h2>
+        </div>
+
+        <div class="nav-links">
+            <a href="/dashboard">Dashboard</a>
+            <a href="/birds">Birds</a>
+            <a href="/eggs">Eggs</a>
+            <a href="/feeds">Feeds</a>
+            <a href="/mortality">Mortality</a>
+            <a href="/sales">Sales</a>
+        </div>
+
+        <button onclick="logout()">
+            Logout
+        </button>
+
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <!-- PAGE HEADER -->
+        <div class="page-header">
+
+            <h1>Egg Production Management</h1>
+
+            <p>
+                Track daily egg production,
+                collection trends, and inventory.
+            </p>
+
+        </div>
+
+        <!-- FORM -->
+        <div class="form-container">
+
+            <h3>Add Egg Record</h3>
+
+            <div class="form-grid">
+
+                <input
+                    id="quantity"
+                    type="number"
+                    placeholder="Eggs Collected (Trays)"
+                >
+
+                <input
+                    id="date"
+                    type="date"
+                >
+
+            </div>
+
+            <button
+                type="button"
+                onclick="addEgg()"
+            >
+                Add Record
+            </button>
+
+        </div>
+
+        <!-- TABLE -->
+        <div class="table-container">
+
+            <h3>Egg Records</h3>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Quantity</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+
+                <tbody id="eggTable"></tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/eggs.js"></script>
+
+</body>
+</html>

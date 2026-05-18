@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f5dc; /* cream */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container */
+.register-container {
+    width: 100%;
+    padding: 20px;
+}
+
+/* Card */
+.register-card {
+    max-width: 400px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    border-top: 6px solid green;
+}
+
+.register-card h2 {
+    margin-bottom: 20px;
+    color: #3b5d2a;
+}
+
+/* Inputs */
+input, select { 
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2f4f1f;
+}
+
+#message {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+a {
+    color: green;
+    text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .register-card {
+        padding: 20px;
+    }
+}
+

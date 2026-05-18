@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Mortality Management</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+
+        <div class="logo">
+            <h2>SAGE FARM</h2>
+        </div>
+
+        <div class="nav-links">
+            <a href="/dashboard">Dashboard</a>
+            <a href="/birds">Birds</a>
+            <a href="/eggs">Eggs</a>
+            <a href="/feeds">Feeds</a>
+            <a href="/mortality">Mortality</a>
+            <a href="/sales">Sales</a>
+        </div>
+
+        <button onclick="logout()">
+            Logout
+        </button>
+
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <!-- PAGE HEADER -->
+        <div class="page-header">
+
+            <h1>Mortality Management</h1>
+
+            <p>
+                Track bird mortality records,
+                monitor disease patterns,
+                and improve flock health management.
+            </p>
+
+        </div>
+
+        <!-- FORM -->
+        <div class="form-container">
+
+            <h3>Add Mortality Record</h3>
+
+            <div class="form-grid">
+
+                <input
+                    id="count"
+                    type="number"
+                    placeholder="Number of Deaths"
+                >
+
+                <input
+                    id="cause"
+                    placeholder="Cause of Mortality"
+                >
+
+                <input
+                    id="date"
+                    type="date"
+                >
+
+            </div>
+
+            <button
+                type="button"
+                onclick="addMortality()"
+            >
+                Add Record
+            </button>
+
+        </div>
+
+        <!-- TABLE -->
+        <div class="table-container">
+
+            <h3>Mortality Records</h3>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Deaths</th>
+                        <th>Cause</th>
+                        <th>Date</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="mortalityTable"></tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/mortality.js"></script>
+
+</body>
+</html>
